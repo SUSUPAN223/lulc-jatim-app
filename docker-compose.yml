@@ -1,0 +1,11 @@
+services:
+  lulc-jatim-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lulc-jatim-app
+    restart: unless-stopped
+    ports:
+      - "8060:8060"
+    environment:
+      - TZ=Asia/Jakarta
